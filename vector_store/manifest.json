@@ -1,0 +1,10 @@
+{
+  "AI_CA3_13000224141.pdf": {
+    "file_hash": "4d2d0adc056dcec0bb9819a6baaadda007384f94bbe441266ae01687522fc019",
+    "size_bytes": 227447,
+    "pages": 4,
+    "chunks": 6,
+    "indexed_at": 1796024864,
+    "embed_backend": "fastembed:BAAI/bge-small-en-v1.5"
+  }
+}

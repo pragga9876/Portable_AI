@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portable Local AI Tutor · Offline USB</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile backdrop -->
+    <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+    <!-- Left Sidebar: Study Materials & USB Chat History -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">AI</div>
+          <div>
+            <div class="brand-title">USB AI Tutor</div>
+            <div class="brand-sub">100% Offline · Zero Footprint</div>
+          </div>
+        </div>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" title="Close panel" aria-label="Close sidebar">✕</button>
+      </div>
+
+      <div class="sidebar-actions">
+        <button id="newChatBtn" class="btn btn-primary btn-full">+ New Study Session</button>
+      </div>
+
+      <!-- Study Materials Manager -->
+      <section class="panel-section">
+        <div class="section-header">
+          <span>Study Materials</span>
+          <button id="reindexBtn" class="btn-link" title="Scan /study_materials for new PDFs">↻ Sync</button>
+        </div>
+
+        <label id="dropZone" class="drop-zone" for="fileUploadInput">
+          <input id="fileUploadInput" type="file" accept=".pdf,.txt,.md" multiple hidden />
+          <div class="drop-title">Drop PDFs or Notes here</div>
+          <div class="drop-hint">or click to add to <code>/study_materials</code></div>
+        </label>
+
+        <div id="indexStats" class="index-stats">Loading index...</div>
+        <div id="docList" class="doc-list"></div>
+      </section>
+
+      <!-- Saved USB Chats -->
+      <section class="panel-section chats-section">
+        <div class="section-header">
+          <span>Saved Sessions (<code>/data/chats</code>)</span>
+        </div>
+        <div id="chatList" class="chat-list"></div>
+      </section>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-area">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="openSidebarBtn" class="icon-btn mobile-only" title="Open library" aria-label="Open sidebar">☰</button>
+
+          <button id="hwBadge" class="hw-pill" title="Click for full hardware & inference diagnostics">
+            <span class="dot" id="llmDot"></span>
+            <span id="hwSummary">Detecting hardware...</span>
+          </button>
+        </div>
+
+        <div class="topbar-right">
+          <label class="model-picker">
+            <span class="picker-label">Model:</span>
+            <select id="modelSelect" aria-label="Select local GGUF model">
+              <option value="">Loading models...</option>
+            </select>
+          </label>
+
+          <button id="studyModeToggle" class="mode-pill active" title="Toggle Zero-Hallucination Citation Mode">
+            <span class="mode-dot"></span>
+            <span id="studyModeLabel">Strict Study Mode</span>
+          </button>
+
+          <button id="themeToggle" class="icon-btn" title="Toggle Light/Dark Theme" aria-label="Toggle theme">◐</button>
+        </div>
+      </header>
+
+      <!-- Hardware / System Diagnostic Popover -->
+      <div id="hwDrawer" class="hw-drawer hidden">
+        <div class="hw-drawer-head">
+          <strong>Host Hardware &amp; USB Runtime Diagnostics</strong>
+          <button id="closeHwDrawer" class="icon-btn">✕</button>
+        </div>
+        <div id="hwDetailsGrid" class="hw-grid"></div>
+      </div>
+
+      <!-- Warning Banner (if binary or GGUF missing) -->
+      <div id="statusBanner" class="status-banner hidden"></div>
+
+      <!-- Chat Messages -->
+      <section id="messagesContainer" class="messages">
+        <div id="emptyState" class="empty-state">
+          <h1>Zero-Hallucination Study Tutor</h1>
+          <p>
+            Running directly off your portable USB drive. Every answer in
+            <strong>Strict Study Mode</strong> is grounded in your uploaded textbooks
+            with exact page citations—and refuses to guess if information is missing.
+          </p>
+          <div class="starter-grid">
+            <button class="starter-card" data-prompt="Summarize the key concepts from my uploaded materials with exact page numbers.">
+              <strong>Summarize Key Concepts</strong>
+              <span>Get a structured overview with page citations</span>
+            </button>
+            <button class="starter-card" data-prompt="Create 5 exam-style practice questions based strictly on my study materials, and cite where each answer appears.">
+              <strong>Exam Practice Quiz</strong>
+              <span>Generate citation-backed review questions</span>
+            </button>
+            <button class="starter-card" data-prompt="List and define the core terminology found in my lecture notes with page references.">
+              <strong>Extract Definitions</strong>
+              <span>Build a verified glossary from your PDFs</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Composer -->
+      <footer class="composer-wrap">
+        <div id="scopeBar" class="scope-bar hidden"></div>
+        <form id="chatForm" class="composer">
+          <textarea
+            id="queryInput"
+            rows="1"
+            placeholder="Ask a question about your textbooks or notes... (Enter to send, Shift+Enter for newline)"
+            required
+          ></textarea>
+          <button id="sendBtn" type="submit" class="btn btn-primary">Send</button>
+        </form>
+      </footer>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

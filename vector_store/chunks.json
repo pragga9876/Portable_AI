@@ -1,0 +1,56 @@
+[
+  {
+    "chunk_id": "8d47dfb7c20ed27c",
+    "source": "AI_CA3_13000224141.pdf",
+    "chapter": "Automatic Vending Machine.",
+    "page": 1,
+    "chunk_index": 0,
+    "text": "Design a Production System for an \nAutomatic Vending Machine.\nby\nSoumayan Chatterjee(13000224141)\nCourse Code : PEC-IT501B\n(Presented for the fulfilment of CA3 Exam)\nSession: July – Dec 2026",
+    "file_hash": "4d2d0adc056dcec0bb9819a6baaadda007384f94bbe441266ae01687522fc019"
+  },
+  {
+    "chunk_id": "916f33580d5d5b81",
+    "source": "AI_CA3_13000224141.pdf",
+    "chapter": "Production System – Automatic Vending Machine",
+    "page": 2,
+    "chunk_index": 0,
+    "text": "27-11-2026\n@ Dept.",
+    "file_hash": "4d2d0adc056dcec0bb9819a6baaadda007384f94bbe441266ae01687522fc019"
+  },
+  {
+    "chunk_id": "edd4f63e40d1af17",
+    "source": "AI_CA3_13000224141.pdf",
+    "chapter": "Production System – Automatic Vending Machine",
+    "page": 2,
+    "chunk_index": 1,
+    "text": "27-11-2026\n@ Dept. of IT                                                                              PEC-IT501B\nProduction System – Automatic Vending Machine\nDefinition :\n•\nRule-based AI system\n•\nUses IF–THEN production rules\n•\nAutomates product selection and dispensing\nMain Components :\n•\nRule Base: Stores IF–THEN rules\n•\nWorking Memory: Stores current machine state\n•\nInference Engine: Applies rules and makes \ndecisions\n•\nControl Strategy: Determines rule execution order\nInput :\n•\nMoney insertion\n•\nProduct selection\n•\nProduct availability\nOutput :\n•\nProduct dispensing\n•\nBalance / Change return",
+    "file_hash": "4d2d0adc056dcec0bb9819a6baaadda007384f94bbe441266ae01687522fc019"
+  },
+  {
+    "chunk_id": "6bfc52e0c3b08b1b",
+    "source": "AI_CA3_13000224141.pdf",
+    "chapter": "Production Rules & Working",
+    "page": 3,
+    "chunk_index": 0,
+    "text": "27-11-2026\n@ Dept. of IT                                                                              PEC-IT501B\nProduction Rules & Working\nIF–THEN Production Rules\nWorking Process\n1. Insert money\n2. Select product\n3. Check balance and stock\n4. Execute matching rule\n5. Dispense product and return change\nGoal: Automated, accurate and efficient \nvending.",
+    "file_hash": "4d2d0adc056dcec0bb9819a6baaadda007384f94bbe441266ae01687522fc019"
+  },
+  {
+    "chunk_id": "959e0d87e910b825",
+    "source": "AI_CA3_13000224141.pdf",
+    "chapter": "Production Rules & Working",
+    "page": 3,
+    "chunk_index": 1,
+    "text": "Execute matching rule\n5. Dispense product and return change\nGoal: Automated, accurate and efficient \nvending. Rule\nCondition (IF)\nAction (THEN)\nR1\nMoney inserted\nUpdate balance\nR2\nProduct selected\nCheck availability\nR3\nSufficient balance\nDispense product\nR4\nInsufficient balance\nDisplay error\nR5\nExtra balance\nReturn change\nR6\nProduct unavailable\nDisplay out of stock",
+    "file_hash": "4d2d0adc056dcec0bb9819a6baaadda007384f94bbe441266ae01687522fc019"
+  },
+  {
+    "chunk_id": "f37f7f1132665524",
+    "source": "AI_CA3_13000224141.pdf",
+    "chapter": "THANK YOU",
+    "page": 4,
+    "chunk_index": 0,
+    "text": "27-11-2026\n@ Dept. of IT                                                                              PEC-IT501B\nTHANK YOU",
+    "file_hash": "4d2d0adc056dcec0bb9819a6baaadda007384f94bbe441266ae01687522fc019"
+  }
+]

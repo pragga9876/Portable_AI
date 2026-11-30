@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "recommended_models": {
+    "low": [
+      {
+        "name": "Qwen3-1.7B-Q4_K_M.gguf",
+        "repo": "Qwen/Qwen3-1.7B-GGUF",
+        "quant": "Q4_K_M",
+        "approx_size_gb": 1.28,
+        "min_ram_gb": 4,
+        "notes": "Best ultra-light model for 4-8 GB RAM CPU-only laptops"
+      },
+      {
+        "name": "Phi-4-mini-instruct-Q4_K_M.gguf",
+        "repo": "bartowski/microsoft_Phi-4-mini-instruct-GGUF",
+        "quant": "Q4_K_M",
+        "approx_size_gb": 2.49,
+        "min_ram_gb": 6,
+        "notes": "Strong STEM/math reasoning for 8 GB RAM systems"
+      }
+    ],
+    "mid": [
+      {
+        "name": "Qwen3-8B-Q4_K_M.gguf",
+        "repo": "Qwen/Qwen3-8B-GGUF",
+        "quant": "Q4_K_M",
+        "approx_size_gb": 5.03,
+        "min_ram_gb": 12,
+        "notes": "Balanced daily driver for 16 GB RAM or 6 GB VRAM GPUs"
+      }
+    ],
+    "high": [
+      {
+        "name": "Gemma-3-12B-it-Q4_K_M.gguf",
+        "repo": "bartowski/google_gemma-3-12b-it-GGUF",
+        "quant": "Q4_K_M",
+        "approx_size_gb": 7.30,
+        "min_ram_gb": 20,
+        "notes": "High-reasoning 12B model for >=24 GB RAM or >=8 GB VRAM"
+      },
+      {
+        "name": "Qwen3-14B-Q4_K_M.gguf",
+        "repo": "Qwen/Qwen3-14B-GGUF",
+        "quant": "Q4_K_M",
+        "approx_size_gb": 9.00,
+        "min_ram_gb": 24,
+        "notes": "Flagship portable tutor model for >=24 GB RAM or >=10 GB VRAM"
+      }
+    ],
+    "embeddings": [
+      {
+        "name": "nomic-embed-text-v1.5.Q4_K_M.gguf",
+        "repo": "nomic-ai/nomic-embed-text-v1.5-GGUF",
+        "approx_size_gb": 0.08,
+        "notes": "Run via llama-server --embedding for zero-Python-dependency CPU embeddings"
+      },
+      {
+        "name": "bge-small-en-v1.5-onnx",
+        "repo": "BAAI/bge-small-en-v1.5",
+        "approx_size_gb": 0.033,
+        "notes": "Used automatically if fastembed (ONNX Runtime) is bundled in portable Python"
+      }
+    ]
+  }
+}

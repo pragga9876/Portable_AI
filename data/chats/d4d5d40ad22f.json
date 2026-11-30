@@ -1,0 +1,17 @@
+{
+  "chat_id": "d4d5d40ad22f",
+  "title": "what is inheritance",
+  "created_at": 1796024749,
+  "updated_at": 1796024749,
+  "messages": [
+    {
+      "role": "user",
+      "content": "what is inheritance"
+    },
+    {
+      "role": "assistant",
+      "content": "I cannot find the answer to this in your uploaded books/PDFs. Please upload the relevant chapter or check another document.",
+      "citations": []
+    }
+  ]
+}

@@ -51,3 +51,5 @@ USB_ROOT/
 2. **USB 3.2 exFAT I/O Optimization**: `hardware_router.py` launches `llama-server` with `--mmap --no-mlock`, avoiding unnecessary host RAM duplication while leveraging sequential USB 3.2 read speeds and OS page cache.
 3. **Dynamic Hardware Routing**: Inspects RAM, physical/logical CPU cores, AVX2/AVX-512/NEON flags, NVIDIA VRAM (`nvidia-smi`), Apple Silicon Metal unified memory, and Vulkan/DRM GPUs to pick the ideal model tier (`low` / `mid` / `high`) and `-t` / `-ngl` / `-c` flags automatically, with a live manual switcher dropdown in the UI.
 4. **Zero-Hallucination Study Mode**: Extracts PDFs page-by-page (`PyMuPDF` primary, `pypdf` fallback), tracks `(source, chapter, page)` metadata, combines dense embeddings + `BM25Okapi` via Reciprocal Rank Fusion (RRF), enforces `temperature=0.1`, and refuses to guess when evidence is absent from `/study_materials`.
+
+5. 
